@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大耳朵 · 定制开发作品集</title>
+<style>
+  :root{
+    --accent:#e85d04; --accent-d:#c2410c; --ink:#1f2430; --muted:#6b7280;
+    --bg:#faf7f2; --card:#ffffff; --line:#ece5da;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+  header{padding:64px 0 40px;text-align:center}
+  .badge{display:inline-block;background:#fff0e5;color:var(--accent-d);font-size:13px;
+    padding:6px 14px;border-radius:20px;margin-bottom:18px;font-weight:600}
+  h1{font-size:2.4rem;letter-spacing:-1px}
+  h1 .accent{color:var(--accent)}
+  .sub{color:var(--muted);font-size:1.1rem;margin-top:12px}
+  .hi{color:var(--accent-d);font-weight:600}
+  section{padding:36px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.5rem;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:5px;height:22px;background:var(--accent);border-radius:3px}
+  .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;
+    box-shadow:0 2px 10px rgba(0,0,0,.03)}
+  .svc .ico{font-size:1.8rem}
+  .svc h3{margin:10px 0 6px;font-size:1.1rem}
+  .svc p{color:var(--muted);font-size:.92rem}
+  .case{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin-bottom:36px}
+  .case:last-child{margin-bottom:0}
+  .case img{width:100%;border-radius:14px;border:1px solid var(--line);
+    box-shadow:0 6px 24px rgba(0,0,0,.08);background:#fff}
+  .case .shot-xiangqi{max-width:340px;margin:0 auto}
+  .case h3{font-size:1.3rem;margin-bottom:8px}
+  .case .tag{display:inline-block;background:#eef6ff;color:#2563eb;font-size:12px;
+    padding:3px 10px;border-radius:12px;margin-bottom:10px}
+  .case .tag.desktop{background:#eaf7ee;color:#15803d}
+  .case ul{list-style:none;margin:12px 0}
+  .case li{padding-left:20px;position:relative;color:var(--muted);font-size:.95rem;margin-bottom:4px}
+  .case li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .case a{color:var(--accent-d);text-decoration:none;font-weight:600;font-size:.95rem}
+  .case a:hover{text-decoration:underline}
+  .steps{display:flex;gap:14px;flex-wrap:wrap}
+  .step{flex:1;min-width:190px;background:var(--card);border:1px solid var(--line);
+    border-radius:14px;padding:20px;position:relative}
+  .step .num{position:absolute;top:-12px;left:18px;background:var(--accent);color:#fff;
+    width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:700}
+  .step h4{margin:6px 0;color:var(--accent-d)}
+  .step p{color:var(--muted);font-size:.9rem}
+  .contact{text-align:center;background:linear-gradient(135deg,#fff5ec,#ffe8d6);
+    border-radius:20px;padding:44px 24px;border:1px solid #ffd9bd}
+  .contact h2{justify-content:center;border:0;margin-bottom:12px}
+  .contact p{color:#7c4a24;margin-bottom:22px}
+  .wechat{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+    font-size:1.1rem;font-weight:700;padding:14px 36px;border-radius:30px;
+    box-shadow:0 6px 18px rgba(232,93,4,.35)}
+  .wechat:hover{background:var(--accent-d)}
+  .wx-id{display:block;margin-top:14px;color:#9a5b2e;font-size:1rem;font-weight:600;letter-spacing:1px}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:32px 0 48px}
+  @media(max-width:680px){
+    h1{font-size:1.9rem}
+    .case{grid-template-columns:1fr}
+    .case .shot-xiangqi{order:-1}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="badge">个人开发者 · 小工具 / 网站定制</span>
+    <h1>你好，我是 <span class="accent">大耳朵</span></h1>
+    <p class="sub">用 AI 协作高效交付 —— 把你的想法，快速变成能用的<span class="hi">网站和小工具</span></p>
+  </header>
+
+  <section>
+    <h2>我能帮你做什么</h2>
+    <div class="services">
+      <div class="svc"><div class="ico">🌐</div><h3>网站 / 落地页</h3>
+        <p>企业展示官网、个人作品集、活动落地页。需求清晰，交付快。</p></div>
+      <div class="svc"><div class="ico">🧩</div><h3>网页小工具 / H5</h3>
+        <p>在线查询工具、计算器、小游戏、互动页面，手机电脑都能用。</p></div>
+      <div class="svc"><div class="ico">⚙️</div><h3>脚本 / 自动化</h3>
+        <p>Excel 批处理、数据清洗、批量改名，把重复劳动交给程序。</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>真实作品</h2>
+    <div class="case">
+      <div class="shot-xiangqi"><img src="./assets/xiangqi.png" alt="田芯象棋界面"></div>
+      <div>
+        <span class="tag">网页游戏 · 人机对战</span>
+        <h3>田芯象棋</h3>
+        <ul>
+          <li>三档 AI 难度、残局挑战、提示、悔棋、认输</li>
+          <li>真人语音播报（将军/胜负）、背景音乐、棋谱记录</li>
+          <li>手机电脑自适应，可直接在线玩</li>
+        </ul>
+        <a href="https://4208178.github.io/xiangqi-h5/" target="_blank">👉 在线试玩</a>
+      </div>
+    </div>
+    <div class="case">
+      <img src="./assets/earconvert.png" alt="EarConvert 界面">
+      <div>
+        <span class="tag desktop">桌面软件 · C# / .NET</span>
+        <h3>EarConvert 格式转换工具</h3>
+        <ul>
+          <li>批量文件转换，中文界面，橙色主题</li>
+          <li>完整安装包 + 签名校验 + GitHub Release 发布</li>
+          <li>中英双语，开源可查</li>
+        </ul>
+        <a href="https://github.com/4208178/earconvert" target="_blank">👉 查看项目</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>怎么合作</h2>
+    <div class="steps">
+      <div class="step"><span class="num">1</span><h4>说需求</h4>
+        <p>微信告诉我你想做什么、给个参考，我报价。</p></div>
+      <div class="step"><span class="num">2</span><h4>付定金</h4>
+        <p>确认需求后付 30%-50% 定金，即可开工。</p></div>
+      <div class="step"><span class="num">3</span><h4>看效果</h4>
+        <p>交付可用的成品，含 2 次修改，满意付尾款。</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="contact">
+      <h2>有想法？聊聊吧</h2>
+      <p>网站、小工具、自动化脚本 —— 说得越具体，报价越准</p>
+      <!-- 把下面的微信号改成你自己的即可 -->
+      <span class="wechat">微信联系我</span>
+      <span class="wx-id">微信号：在这里填你的微信号</span>
+    </div>
+  </section>
+
+  <footer>© 大耳朵 · 用 AI 协作，把想法快速变成现实</footer>
+</div>
+</body>
+</html>
